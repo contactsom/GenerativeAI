@@ -56,7 +56,6 @@ curl https://api.groq.com/openai/v1/chat/completions -s \
 
 pip install -r requirements.txt
 
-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
 
 pip freeze > requirements_1.txt
 
