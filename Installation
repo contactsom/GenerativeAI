@@ -1,0 +1,65 @@
+Use the Virtual Environment
+1. Create the Virtual Environment
+    python3 -m venv myenv
+
+2. Activate the Virtual Environment
+    source myenv/bin/activate
+
+3. Install numpy
+    pip install numpy
+
+    Message : Successfully installed numpy-2.3.1
+
+
+pip install langchain
+pip install --upgrade pip
+pip freeze | grep langchain
+pip install langchain-community
+pip freeze | grep langchain
+pip install langchain-openai
+pip install langchain-ollama
+pip freeze | grep langchain
+pip install langchain-groq
+ollama --version
+ollama serve
+pip install -U ollama
+pip install -U ollama
+
+
+https://console.groq.com/
+To get all the foldr including .folder name
+ls -la
+
+https://github.com/ollama/ollama?tab=readme-ov-file
+ollama run gemma3:1b Gemma 3	1B	815MB
+
+
+Update the Ollama running:
+pip install -U ollama
+
+The LangChain Ollama integration lives in the langchain-ollama package:
+pip install -U ollama
+
+
+
+curl https://api.groq.com/openai/v1/chat/completions -s \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer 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" \
+-d '{
+"model": "meta-llama/llama-4-scout-17b-16e-instruct",
+"messages": [{
+    "role": "user",
+    "content": "Explain the importance of fast language models"
+}]
+}'
+
+
+pip install -r requirements.txt
+
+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
+
+pip freeze > requirements_1.txt
+
+TODO:
+I need to use the
+Vector DB
