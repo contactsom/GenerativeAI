@@ -19,7 +19,18 @@ Educational interface for exploring
 
 - **Vector DB UI:**  
   `source /Users/om/GenerativeAI/myenv/bin/activate`  
-  `streamlit run /Users/om/GenerativeAI/streamlit_app_folder/streamlit_app.py`  
+  `streamlit run /Users/om/GenerativeAI/streamlit_app_folder/streamlit_app.py` 
+
+- **streamlit DB UI:** 
+  1. Session Management
+  2. Processing Prompt
+  ` (myenv) om@OMs-MacBook-Pro GenerativeAI % streamlit run /Users/om/GenerativeAI/streamlit_app_folder/streamlit_app.py `
+
+- **streamlit  UI With Chat History:** 
+`streamlit run app_ui_chathistory.py`
+ ` (myenv) om@OMs-MacBook-Pro GenerativeAI % streamlit run app_ui_chathistory.py`
+
+
 
 ---
 

@@ -27,5 +27,5 @@ def query_notes(symptoms: str, top_k: int = 5):
         print(f"Doctor Notes: {metadata['doctor_notes']}")
     return results
 
-ingest_notes('/Users/om/GenerativeAI/data/healthcare_patient_records.csv')
+ingest_notes('/Users/om/GenerativeAI/rag/healthcare_patient_records.csv')
 query_notes('Sharp back pain and numbness in legs')
